@@ -1,0 +1,6 @@
+gate,threshold,observed_mid,observed_bid_ask,result
+Positive total P&L (mid),> 0 pips,+901.2 pips,-,PASS
+Positive total P&L (actual bid/ask),> 0 pips,-,+477.5 pips,PASS
+Daily Sharpe ratio,>= 1.00 bid/ask or >= 1.30 mid,1.90,1.01,PASS
+Positive calendar years,>= 2 of 3 years,3 / 3,2 / 3,PASS
+Maximum drawdown,<= 215 pips (MC 95th pct cap),108.0 pips,145.0 pips,PASS

@@ -1,0 +1,19 @@
+component,cost_regime,trades,total_pips,annualised_pips,mean_pips_per_trade,win_rate_pct,profit_factor,sharpe_daily,sortino_daily,max_drawdown_pips,longest_underwater_days,positive_years_of_8
+"Sleeve A (Filtered, 3 legs)",Mid (0 spread),3956,5166.8,627.5,1.306,57.71,1.544,3.256,5.909,155.0,94,8
+"Sleeve A (Filtered, 3 legs)",Actual bid/ask,3956,4094.9,497.3,1.035,55.71,1.41,2.584,4.509,203.4,160,8
+"Sleeve A (Filtered, 3 legs)",0.5-pip stress,3956,3188.8,387.3,0.806,54.47,1.307,2.018,3.412,202.3,178,8
+"Sleeve B (Unfiltered, 3 legs)",Mid (0 spread),5224,5968.7,724.9,1.143,56.55,1.41,2.943,4.89,327.0,141,8
+"Sleeve B (Unfiltered, 3 legs)",Actual bid/ask,5223,4548.7,552.4,0.871,54.8,1.299,2.241,3.594,404.4,331,8
+"Sleeve B (Unfiltered, 3 legs)",0.5-pip stress,5224,3356.7,407.7,0.643,53.69,1.213,1.656,2.585,405.0,475,7
+Leg 1 (Filtered session flow),Mid (0 spread),807,2073.8,251.8,2.57,59.48,1.824,1.928,3.488,120.4,226,8
+Leg 1 (Filtered session flow),Actual bid/ask,807,1863.2,226.3,2.309,58.24,1.716,1.736,3.084,125.0,246,8
+Leg 1 (Filtered session flow),0.5-pip stress,807,1670.3,202.8,2.07,57.37,1.622,1.56,2.728,141.8,311,8
+Leg 1 (Unfiltered session flow),Mid (0 spread),2075,2875.7,349.2,1.386,55.47,1.38,1.788,2.789,370.4,482,7
+Leg 1 (Unfiltered session flow),Actual bid/ask,2074,2317.0,281.4,1.117,54.39,1.296,1.44,2.21,431.3,560,7
+Leg 1 (Unfiltered session flow),0.5-pip stress,2075,1838.2,223.2,0.886,53.64,1.228,1.143,1.731,476.9,584,7
+Leg 2 (Short-horizon follow-on),Mid (0 spread),2074,1616.6,196.3,0.779,57.14,1.397,2.007,3.073,152.2,126,8
+Leg 2 (Short-horizon follow-on),Actual bid/ask,2074,1031.2,125.2,0.497,54.58,1.238,1.278,1.89,169.9,392,8
+Leg 2 (Short-horizon follow-on),0.5-pip stress,2074,579.6,70.4,0.279,53.13,1.128,0.719,1.037,189.5,574,7
+"Leg 3 (Benchmark fixing flow, one-way)",Mid (0 spread),1075,1476.5,179.3,1.373,57.49,1.506,1.735,2.87,101.9,154,8
+"Leg 3 (Benchmark fixing flow, one-way)",Actual bid/ask,1075,1200.5,145.8,1.117,56.0,1.395,1.412,2.278,116.9,205,8
+"Leg 3 (Benchmark fixing flow, one-way)",0.5-pip stress,1075,939.0,114.0,0.873,54.88,1.298,1.107,1.745,131.4,292,7

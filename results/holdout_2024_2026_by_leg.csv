@@ -1,0 +1,13 @@
+leg,validation_status,cost_regime,trades,total_pips,mean_pips_per_trade,win_rate_pct,sharpe_daily
+Leg 1 (Filtered session flow),Pre-registered holdout,Mid (0 spread),328,353.2,1.077,57.93,1.218
+Leg 1 (Filtered session flow),Pre-registered holdout,Actual bid/ask,328,266.7,0.813,56.71,0.923
+Leg 1 (Filtered session flow),Pre-registered holdout,0.5-pip stress,328,189.2,0.577,55.79,0.654
+Leg 2 (Short-horizon follow-on),Pre-registered holdout,Mid (0 spread),773,501.1,0.648,54.46,1.932
+Leg 2 (Short-horizon follow-on),Pre-registered holdout,Actual bid/ask,773,265.7,0.344,52.13,1.023
+Leg 2 (Short-horizon follow-on),Pre-registered holdout,0.5-pip stress,773,114.6,0.148,50.84,0.442
+"Leg 3 (Benchmark fixing flow, original one-way)",Pre-registered holdout,Mid (0 spread),387,46.9,0.121,51.68,0.163
+"Leg 3 (Benchmark fixing flow, original one-way)",Pre-registered holdout,Actual bid/ask,387,-54.9,-0.142,50.13,-0.191
+"Leg 3 (Benchmark fixing flow, original one-way)",Pre-registered holdout,0.5-pip stress,387,-146.6,-0.379,48.84,-0.509
+"Leg 3 (Benchmark fixing flow, two-way diagnostic)",Post-holdout diagnostic (no clean holdout),Mid (0 spread),772,356.6,0.462,52.07,0.83
+"Leg 3 (Benchmark fixing flow, two-way diagnostic)",Post-holdout diagnostic (no clean holdout),Actual bid/ask,772,152.9,0.198,50.78,0.357
+"Leg 3 (Benchmark fixing flow, two-way diagnostic)",Post-holdout diagnostic (no clean holdout),0.5-pip stress,772,-29.4,-0.038,50.0,-0.069

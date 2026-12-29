@@ -1,0 +1,7 @@
+pair,median_spread_pips,cost_regime,trades,total_pips,mean_pips_per_day,sharpe_daily,t_stat_daily,max_drawdown_pips,positive_years_of_8
+EUR/USD,0.3,Mid (0 spread),3956,5166.8,2.49,3.26,9.34,155.0,8
+EUR/USD,0.3,Actual bid/ask,3956,4094.9,1.973,2.58,7.42,203.4,8
+GBP/USD,0.8,Mid (0 spread),3908,3965.7,1.91,1.68,4.84,373.2,8
+GBP/USD,0.8,Actual bid/ask,3908,630.8,0.304,0.27,0.77,647.2,4
+USD/JPY (USD-aligned),0.3,Mid (0 spread),3931,2263.1,1.091,1.38,3.97,284.1,8
+USD/JPY (USD-aligned),0.3,Actual bid/ask,3931,842.3,0.406,0.51,1.48,512.3,5
